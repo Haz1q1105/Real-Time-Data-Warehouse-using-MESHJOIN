@@ -104,4 +104,3 @@ Chen, D., Sain, S. L., and Guo, K. *Online Retail*. UCI Machine Learning Reposit
 ## Author
 
 **Haziq Mubashir**, Data Science, FAST NUCES Islamabad
-Course project for Data Warehousing & Business Intelligence (Fall 2026), graded 93/100.
