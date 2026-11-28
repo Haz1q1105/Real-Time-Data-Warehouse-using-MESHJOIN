@@ -4,7 +4,17 @@
 
 A data warehouse for a retail chain that loads **online sales in near real time** and **store sales every hour**. Each sale is enriched with customer and product details using the **MESHJOIN** stream-relation join, loaded into a **MySQL star schema**, and analysed with **20 OLAP queries**.
 
-<!-- Demo GIF goes here -->
+
+
+https://github.com/user-attachments/assets/68423106-87ac-4828-acbf-281052dcf4a4
+
+
+
+
+
+
+
+
 
 ## The problem
 
